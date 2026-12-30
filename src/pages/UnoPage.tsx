@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowUpRight } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import GameTile from '../components/GameTile'
 import { unoVariants } from '../data/games'
 
